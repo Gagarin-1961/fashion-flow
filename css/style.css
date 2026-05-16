@@ -2,16 +2,18 @@
    CSS Custom Properties
    ======================================== */
 :root {
-    --color-bg: #F5F0E8;
-    --color-bg-light: #FDFBF7;
-    --color-accent: #A3B18A;
-    --color-accent-dark: #8B9E7C;
-    --color-accent-deeper: #6B7F5C;
+    --color-bg: #F9F5ED;
+    --color-bg-light: #F6F4E8;
+    --color-accent: #C9D2BA;
+    --color-accent-dark: #9CA38D;
+    --color-accent-deeper: #889178;
     --color-heading: #3D3229;
     --color-text: #5A5A5A;
-    --color-gold: #C9A96E;
+    --color-gold: #B68D68;
     --color-white: #FFFFFF;
-    --color-overlay: rgba(139, 158, 124, 0.85);
+    --color-overlay: rgba(156, 163, 141, 0.85);
+    --color-header: #969C88;
+    --color-footer: #C9D2BA;
 
     --font-heading: 'Cormorant Garamond', Georgia, serif;
     --font-body: 'Montserrat', 'Segoe UI', sans-serif;
@@ -120,7 +122,7 @@ input {
 }
 
 .section-title--light {
-    color: var(--color-white);
+    color: var(--color-heading);
 }
 
 /* ========================================
@@ -179,14 +181,15 @@ input {
     width: 100%;
     z-index: 1000;
     padding: 0 0;
+    background: var(--color-header);
     transition: background var(--transition), box-shadow var(--transition), backdrop-filter var(--transition);
 }
 
 .header--scrolled {
-    background: rgba(245, 240, 232, 0.85);
+    background: rgba(150, 156, 136, 0.92);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
-    box-shadow: 0 2px 20px rgba(61, 50, 41, 0.08);
+    box-shadow: 0 2px 20px rgba(61, 50, 41, 0.12);
 }
 
 .header__inner {
@@ -200,7 +203,7 @@ input {
     font-family: var(--font-heading);
     font-size: 1.75rem;
     font-weight: 600;
-    color: var(--color-heading);
+    color: var(--color-white);
     letter-spacing: 1px;
 }
 
@@ -212,7 +215,7 @@ input {
 .header__link {
     font-size: 0.9rem;
     font-weight: 500;
-    color: var(--color-text);
+    color: rgba(255, 255, 255, 0.85);
     position: relative;
     padding: 4px 0;
     transition: color var(--transition);
@@ -225,13 +228,13 @@ input {
     left: 0;
     width: 0;
     height: 1.5px;
-    background: var(--color-accent-dark);
+    background: var(--color-white);
     transition: width var(--transition);
 }
 
 .header__link:hover,
 .header__link.active {
-    color: var(--color-heading);
+    color: var(--color-white);
 }
 
 .header__link:hover::after,
@@ -259,7 +262,7 @@ input {
     display: block;
     width: 100%;
     height: 2px;
-    background: var(--color-heading);
+    background: var(--color-white);
     border-radius: 2px;
     transition: transform var(--transition), opacity var(--transition);
 }
@@ -834,7 +837,7 @@ input {
    ======================================== */
 .reviews {
     padding: 100px 0;
-    background: var(--color-accent-dark);
+    background: var(--color-bg);
 }
 
 .reviews__grid {
@@ -943,20 +946,20 @@ input {
     justify-content: center;
     font-size: 0.9rem;
     font-weight: 500;
-    color: var(--color-white);
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    transition: background var(--transition), border-color var(--transition);
+    color: var(--color-text);
+    border: 1px solid rgba(61, 50, 41, 0.2);
+    transition: background var(--transition), border-color var(--transition), color var(--transition);
 }
 
 .reviews__page-btn.active {
-    background: var(--color-white);
-    color: var(--color-accent-dark);
-    border-color: var(--color-white);
+    background: var(--color-accent-dark);
+    color: var(--color-white);
+    border-color: var(--color-accent-dark);
 }
 
 .reviews__page-btn:hover:not(.active) {
-    background: rgba(255, 255, 255, 0.15);
-    border-color: rgba(255, 255, 255, 0.5);
+    background: rgba(156, 163, 141, 0.15);
+    border-color: rgba(61, 50, 41, 0.3);
 }
 
 .reviews__page-arrow {
@@ -964,7 +967,7 @@ input {
 }
 
 .reviews__page-arrow svg {
-    color: var(--color-white);
+    color: var(--color-text);
 }
 
 /* ========================================
@@ -1199,8 +1202,8 @@ input {
    FOOTER
    ======================================== */
 .footer {
-    background: var(--color-accent-dark);
-    color: rgba(255, 255, 255, 0.85);
+    background: var(--color-footer);
+    color: var(--color-heading);
     padding-top: 0;
 }
 
@@ -1220,14 +1223,14 @@ input {
     font-family: var(--font-heading);
     font-size: 1.75rem;
     font-weight: 600;
-    color: var(--color-white);
+    color: var(--color-heading);
 }
 
 .footer__heading {
     font-family: var(--font-heading);
     font-size: 1.05rem;
     font-weight: 600;
-    color: var(--color-white);
+    color: var(--color-heading);
     margin-bottom: 8px;
     margin-top: 16px;
 }
@@ -1253,12 +1256,12 @@ input {
     left: 0;
     width: 0;
     height: 1px;
-    background: var(--color-white);
+    background: var(--color-heading);
     transition: width var(--transition);
 }
 
 .footer__link:hover {
-    color: var(--color-white);
+    color: var(--color-heading);
 }
 
 .footer__link:hover::after {
@@ -1278,26 +1281,26 @@ input {
     width: 40px;
     height: 40px;
     border-radius: var(--radius-full);
-    background: rgba(255, 255, 255, 0.12);
-    color: var(--color-white);
+    background: rgba(61, 50, 41, 0.1);
+    color: var(--color-heading);
     transition: transform var(--transition), background var(--transition);
 }
 
 .footer__social-icon:hover {
     transform: scale(1.1);
-    background: rgba(255, 255, 255, 0.25);
+    background: rgba(61, 50, 41, 0.2);
     animation: pulse 0.4s ease;
 }
 
 @keyframes pulse {
-    0% { box-shadow: 0 0 0 0 rgba(255,255,255,0.3); }
-    100% { box-shadow: 0 0 0 12px rgba(255,255,255,0); }
+    0% { box-shadow: 0 0 0 0 rgba(61,50,41,0.15); }
+    100% { box-shadow: 0 0 0 12px rgba(61,50,41,0); }
 }
 
 .footer__bottom {
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: 1px solid rgba(61, 50, 41, 0.15);
     padding: 20px 0;
     text-align: center;
     font-size: 0.8rem;
-    color: rgba(255, 255, 255, 0.5);
+    color: rgba(61, 50, 41, 0.5);
 }
