@@ -1,0 +1,300 @@
+/* ========================================
+   Desktop Medium (992px – 1200px)
+   ======================================== */
+@media (max-width: 1200px) {
+    .hero__title {
+        font-size: 2.6rem;
+    }
+
+    .specialists__slide {
+        padding: 36px;
+    }
+
+    .booking__form-side {
+        padding: 60px 40px;
+    }
+}
+
+/* ========================================
+   Tablet (768px – 991px)
+   ======================================== */
+@media (max-width: 991px) {
+    .header__burger {
+        display: flex;
+    }
+
+    .header__nav {
+        display: none;
+    }
+
+    .hero__inner {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        text-align: center;
+    }
+
+    .hero__subtitle {
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero__btn {
+        margin: 0 auto;
+    }
+
+    .hero__image {
+        max-height: 400px;
+    }
+
+    .concept__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .concept__text {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .concept__image-wrapper--right {
+        grid-column: 1;
+    }
+
+    .why-us__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .services__panel-inner {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .services__panel-image img {
+        height: 300px;
+    }
+
+    .specialists__slide {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding: 32px;
+    }
+
+    .specialists__photo img {
+        height: 350px;
+    }
+
+    .reviews__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .booking__inner {
+        grid-template-columns: 1fr;
+    }
+
+    .booking__image-side {
+        height: 300px;
+    }
+
+    .booking__form-side {
+        padding: 48px 32px;
+    }
+
+    .footer__inner {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        text-align: center;
+    }
+
+    .footer__socials {
+        justify-content: center;
+    }
+}
+
+/* ========================================
+   Mobile (< 768px)
+   ======================================== */
+@media (max-width: 767px) {
+    :root {
+        --header-height: 64px;
+    }
+
+    .container {
+        padding: 0 16px;
+    }
+
+    .section-title {
+        font-size: 2rem;
+        margin-bottom: 32px;
+    }
+
+    .hero {
+        padding: calc(var(--header-height) + 32px) 0 40px;
+    }
+
+    .hero__title {
+        font-size: 2rem;
+    }
+
+    .hero__subtitle {
+        font-size: 0.95rem;
+    }
+
+    .hero__image {
+        max-height: 320px;
+    }
+
+    .hero__quote {
+        margin-top: 32px;
+    }
+
+    .quote-text {
+        font-size: 1.1rem;
+    }
+
+    .concept {
+        padding: 60px 0;
+    }
+
+    .concept__image {
+        height: 240px;
+    }
+
+    .why-us {
+        padding: 60px 0;
+    }
+
+    .why-us__card {
+        padding: 24px;
+    }
+
+    .services {
+        padding: 60px 0;
+    }
+
+    .services__tabs {
+        gap: 4px;
+        margin-bottom: 32px;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        padding-bottom: 8px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+
+    .services__tabs::-webkit-scrollbar {
+        display: none;
+    }
+
+    .services__tab {
+        padding: 8px 16px;
+        font-size: 0.8rem;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+
+    .services__panel-image img {
+        height: 220px;
+    }
+
+    .services__panel-info h3 {
+        font-size: 1.5rem;
+    }
+
+    .specialists {
+        padding: 60px 0;
+    }
+
+    .specialists__arrow {
+        width: 36px;
+        height: 36px;
+    }
+
+    .specialists__arrow svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .specialists__slide {
+        padding: 24px;
+    }
+
+    .specialists__name {
+        font-size: 1.5rem;
+    }
+
+    .specialists__skills {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .specialists__photo img {
+        height: 280px;
+    }
+
+    .reviews {
+        padding: 60px 0;
+    }
+
+    .reviews__pagination {
+        gap: 4px;
+    }
+
+    .reviews__page-btn {
+        width: 36px;
+        height: 36px;
+        font-size: 0.8rem;
+    }
+
+    .booking__image-side {
+        height: 240px;
+    }
+
+    .booking__form-side {
+        padding: 32px 16px;
+    }
+
+    .booking__form-side .section-title {
+        font-size: 1.8rem;
+    }
+
+    .booking__subtitle {
+        font-size: 1.1rem;
+    }
+
+    .footer__inner {
+        padding: 40px 16px 32px;
+        gap: 24px;
+    }
+
+    .header__logo {
+        font-size: 1.4rem;
+    }
+}
+
+/* ========================================
+   Small Mobile (< 480px)
+   ======================================== */
+@media (max-width: 480px) {
+    .hero__title {
+        font-size: 1.7rem;
+    }
+
+    .section-title {
+        font-size: 1.7rem;
+    }
+
+    .btn {
+        padding: 12px 32px;
+        font-size: 0.9rem;
+    }
+
+    .specialists__skills-col {
+        gap: 6px;
+    }
+
+    .skill-tag {
+        font-size: 0.75rem;
+        padding: 5px 10px;
+    }
+}

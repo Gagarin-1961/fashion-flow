@@ -1,0 +1,225 @@
+/* ========================================
+   Scroll Animations
+   ======================================== */
+
+/* Base states for animated elements */
+.anim-fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.anim-fade-right {
+    opacity: 0;
+    transform: translateX(-40px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.anim-fade-left {
+    opacity: 0;
+    transform: translateX(40px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.anim-reveal-right {
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path 0.9s ease;
+}
+
+.anim-reveal-left {
+    clip-path: inset(0 0 0 100%);
+    transition: clip-path 0.9s ease;
+}
+
+/* Visible states */
+.anim-fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.anim-fade-right.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.anim-fade-left.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.anim-reveal-right.visible {
+    clip-path: inset(0 0 0 0);
+}
+
+.anim-reveal-left.visible {
+    clip-path: inset(0 0 0 0);
+}
+
+/* Staggered delays for cards */
+.anim-fade-up[style*="--delay: 0"] { transition-delay: 0ms; }
+.anim-fade-up[style*="--delay: 1"] { transition-delay: 100ms; }
+.anim-fade-up[style*="--delay: 2"] { transition-delay: 200ms; }
+.anim-fade-up[style*="--delay: 3"] { transition-delay: 300ms; }
+.anim-fade-up[style*="--delay: 4"] { transition-delay: 400ms; }
+.anim-fade-up[style*="--delay: 5"] { transition-delay: 500ms; }
+.anim-fade-up[style*="--delay: 6"] { transition-delay: 600ms; }
+
+/* ========================================
+   Tab Content Transitions
+   ======================================== */
+.services__panel {
+    animation: none;
+}
+
+.services__panel.active {
+    animation: fadeInTab 0.4s ease forwards;
+}
+
+@keyframes fadeInTab {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========================================
+   Slider Transitions
+   ======================================== */
+.specialists__slide {
+    animation: none;
+}
+
+.specialists__slide.slide-in-right {
+    animation: slideInRight 0.5s ease forwards;
+}
+
+.specialists__slide.slide-in-left {
+    animation: slideInLeft 0.5s ease forwards;
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ========================================
+   Stars Shine Effect
+   ======================================== */
+.reviews__stars svg {
+    opacity: 0;
+    transform: scale(0.5);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.reviews__card.visible .reviews__stars svg:nth-child(1) { transition-delay: 0.1s; }
+.reviews__card.visible .reviews__stars svg:nth-child(2) { transition-delay: 0.2s; }
+.reviews__card.visible .reviews__stars svg:nth-child(3) { transition-delay: 0.3s; }
+.reviews__card.visible .reviews__stars svg:nth-child(4) { transition-delay: 0.4s; }
+.reviews__card.visible .reviews__stars svg:nth-child(5) { transition-delay: 0.5s; }
+
+.reviews__card.visible .reviews__stars svg {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* ========================================
+   Skill Tags Staggered
+   ======================================== */
+.skill-tag {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.specialists__slide.active .skill-tag {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.specialists__slide.active .specialists__skills-col:first-child .skill-tag:nth-child(1) { transition-delay: 0.1s; }
+.specialists__slide.active .specialists__skills-col:first-child .skill-tag:nth-child(2) { transition-delay: 0.15s; }
+.specialists__slide.active .specialists__skills-col:first-child .skill-tag:nth-child(3) { transition-delay: 0.2s; }
+.specialists__slide.active .specialists__skills-col:first-child .skill-tag:nth-child(4) { transition-delay: 0.25s; }
+.specialists__slide.active .specialists__skills-col:first-child .skill-tag:nth-child(5) { transition-delay: 0.3s; }
+
+.specialists__slide.active .specialists__skills-col:last-child .skill-tag:nth-child(1) { transition-delay: 0.15s; }
+.specialists__slide.active .specialists__skills-col:last-child .skill-tag:nth-child(2) { transition-delay: 0.2s; }
+.specialists__slide.active .specialists__skills-col:last-child .skill-tag:nth-child(3) { transition-delay: 0.25s; }
+.specialists__slide.active .specialists__skills-col:last-child .skill-tag:nth-child(4) { transition-delay: 0.3s; }
+
+/* ========================================
+   Services list lines draw animation
+   ======================================== */
+.services__list li {
+    border-bottom-color: transparent;
+    background-image: linear-gradient(to right, rgba(61, 50, 41, 0.1), rgba(61, 50, 41, 0.1));
+    background-size: 0% 1px;
+    background-position: bottom left;
+    background-repeat: no-repeat;
+    transition: background-size 0.6s ease;
+}
+
+.services__panel.active .services__list li {
+    background-size: 100% 1px;
+}
+
+.services__panel.active .services__list li:nth-child(1) { transition-delay: 0.1s; }
+.services__panel.active .services__list li:nth-child(2) { transition-delay: 0.2s; }
+.services__panel.active .services__list li:nth-child(3) { transition-delay: 0.3s; }
+.services__panel.active .services__list li:nth-child(4) { transition-delay: 0.4s; }
+.services__panel.active .services__list li:nth-child(5) { transition-delay: 0.5s; }
+
+/* ========================================
+   Prefers Reduced Motion
+   ======================================== */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .anim-fade-up,
+    .anim-fade-right,
+    .anim-fade-left,
+    .anim-reveal-right,
+    .anim-reveal-left {
+        opacity: 1;
+        transform: none;
+        clip-path: none;
+    }
+
+    .skill-tag {
+        opacity: 1;
+        transform: none;
+    }
+
+    .reviews__stars svg {
+        opacity: 1;
+        transform: none;
+    }
+}
