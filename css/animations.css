@@ -22,13 +22,15 @@
 }
 
 .anim-reveal-right {
-    clip-path: inset(0 100% 0 0);
-    transition: clip-path 0.9s ease;
+    opacity: 0;
+    transform: translateX(-40px) scale(0.97);
+    transition: opacity 0.8s ease, transform 0.8s ease;
 }
 
 .anim-reveal-left {
-    clip-path: inset(0 0 0 100%);
-    transition: clip-path 0.9s ease;
+    opacity: 0;
+    transform: translateX(40px) scale(0.97);
+    transition: opacity 0.8s ease, transform 0.8s ease;
 }
 
 /* Visible states */
@@ -48,11 +50,13 @@
 }
 
 .anim-reveal-right.visible {
-    clip-path: inset(0 0 0 0);
+    opacity: 1;
+    transform: translateX(0) scale(1);
 }
 
 .anim-reveal-left.visible {
-    clip-path: inset(0 0 0 0);
+    opacity: 1;
+    transform: translateX(0) scale(1);
 }
 
 /* Staggered delays for cards */
@@ -210,7 +214,6 @@
     .anim-reveal-left {
         opacity: 1;
         transform: none;
-        clip-path: none;
     }
 
     .skill-tag {
