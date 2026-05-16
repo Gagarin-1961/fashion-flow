@@ -409,6 +409,7 @@ input {
 .concept__grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
     gap: 40px;
     align-items: center;
 }
@@ -429,13 +430,19 @@ input {
     transform: scale(1.03);
 }
 
-.concept__image-wrapper--right {
-    grid-column: 2;
+.concept__image-wrapper--left {
+    grid-column: 1;
+    grid-row: 1;
 }
 
 .concept__text {
     grid-column: 2;
     grid-row: 1;
+}
+
+.concept__image-wrapper--right {
+    grid-column: 2;
+    grid-row: 2;
 }
 
 .concept__text p {
